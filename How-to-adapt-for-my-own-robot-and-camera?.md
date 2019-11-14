@@ -12,6 +12,7 @@ For more details about camera matrix please refer to  https://docs.opencv.org/2.
 
 ## Alternative installations
 If you have another calibration object instead of the red ball, you need to modify `get_center` in either python script or jupyter notebook.
+
 If it is a ball of another color, adjust the boundaries:
     saturation[(hsv[...,0] > 15) & (hsv[...,0] < 165)]=0
 For our red ball it works for hue less than 15, or more than 165. So we nullify the rest of an image.
